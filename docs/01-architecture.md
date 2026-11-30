@@ -5,7 +5,7 @@
 <!--
 HOW TO USE THIS TEMPLATE
 - Replace every block marked ✏️ WRITE with your own words. Short and specific beats long.
-- Replace every 📸 SCREENSHOT line with an image: ![alt text](images/<file-name>.png)
+- 📸 marks an image still to add.
 - Delete these HTML comments before the repo goes public.
 -->
 
@@ -32,20 +32,18 @@ HOW TO USE THIS TEMPLATE
 ✏️ WRITE (1–2 sentences): Why an isolated NAT Network, and why its built-in DHCP is turned off.
 *Hint: isolation from your home network; every VM gets a static IP, so no DHCP is needed.*
 
-📸 SCREENSHOT: VirtualBox NAT Network settings for `NF-LAN` → `images/t1-nat-network.png`
+![NF-LAN NAT Network settings](images/t1-nat-network.png)
 
 ## 4. Building DC01
 
 ### 4.1 Base configuration
 ✏️ WRITE: The settings you applied (name, static IP, gateway, DNS, time zone) and why a DC needs a static IP.
 
-📸 SCREENSHOT: IPv4 settings of DC01 → `images/t1-dc01-ip.png`
-
 ### 4.2 Promoting to a domain controller
 ✏️ WRITE: The forest/domain name, NetBIOS name and functional level you chose, and one line on why.
 *Hint: why a subdomain of a public domain instead of `.local`; why Windows Server 2016 level.*
 
-📸 SCREENSHOT: Server Manager → Local Server showing DC01 in `ad.nilefreight.com` → `images/t1-dc01-domain.png`
+![DC01 joined to ad.nilefreight.com](images/t1-dc01-domain.png)
 
 ### 4.3 Post-promotion configuration
 
@@ -55,8 +53,9 @@ HOW TO USE THIS TEMPLATE
 | Reverse lookup zone | 10.10.10.0/24 | ✏️ |
 | DNS forwarder | ✏️ | ✏️ |
 
-📸 SCREENSHOT: ADAC showing Recycle Bin enabled → `images/t1-recycle-bin.png`
-📸 SCREENSHOT: DNS Manager with forward + reverse zones → `images/t1-dns-zones.png`
+![Recycle Bin enabled in ADAC](images/t1-recycle-bin.png)
+
+![Forward and reverse DNS zones with DC01's PTR record](images/t1-dns-zones.png)
 
 ## 5. Validation
 
@@ -68,7 +67,15 @@ HOW TO USE THIS TEMPLATE
 | Name resolution (external) | `nslookup google.com` | ✏️ |
 | Recycle Bin | `Get-ADOptionalFeature -Filter *` | ✏️ |
 
-📸 SCREENSHOT: PowerShell window with the validation output → `images/t1-validation.png`
+✏️ PASTE: Run the command below on DC01 and paste its output into the code block.
+
+```powershell
+hostname; Get-ADDomain | Select DNSRoot,NetBIOSName; (Get-ADForest).ForestMode; nslookup ad.nilefreight.com; nslookup 10.10.10.10; nslookup google.com.
+```
+
+```text
+✏️ output here
+```
 
 ## 6. Problems I hit and how I fixed them
 
