@@ -1,1 +1,1 @@
-Screenshots used as evidence in the docs. Name them by task: `t1-...`, `t2-...`.
+Screenshots used as evidence in the docs. Named by task: `t1-...`, `t2-...`.
