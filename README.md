@@ -30,7 +30,8 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | # | Task | Status | Docs |
 | --- | --- | --- | --- |
 | 1 | First domain controller (DC01) and forest | ✅ Done | [01-architecture](docs/01-architecture.md) |
-| 2 | Second domain controller (DC02) and replication | ⏳ Next | |
+| 2 | Second domain controller (DC02) and replication | ✅ Done | [02-second-dc](docs/02-second-dc.md) |
+| 3 | Join FS01 and CL01 to the domain | ⏳ Next | |
 
 ## Repository layout
 
