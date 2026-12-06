@@ -1,0 +1,13 @@
+Department,Title,Groups
+Sales,Sales Manager,GG_Sales_Staff;GG_Sales_Managers
+Sales,Sales Representative,GG_Sales_Staff
+Finance,Finance Manager,GG_Finance_Staff;GG_Finance_Managers
+Finance,Accountant,GG_Finance_Staff
+HR,HR Manager,GG_HR_Staff;GG_HR_Managers
+HR,HR Specialist,GG_HR_Staff
+Operations,Operations Manager,GG_Operations_Staff;GG_Operations_Managers
+Operations,Operations Supervisor,GG_Operations_Staff;GG_Operations_Supervisors
+Operations,Logistics Coordinator,GG_Operations_Staff
+IT,IT Manager,GG_IT_Staff;GG_IT_Managers
+IT,Systems Administrator,GG_IT_Staff;GG_IT_SysAdmins
+IT,Helpdesk Technician,GG_IT_Staff;GG_IT_Helpdesk
