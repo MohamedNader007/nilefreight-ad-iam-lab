@@ -32,7 +32,8 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | 1 | First domain controller (DC01) and forest | ✅ Done | [01-architecture](docs/01-architecture.md) |
 | 2 | Second domain controller (DC02) and replication | ✅ Done | [02-second-dc](docs/02-second-dc.md) |
 | 3 | Join FS01 and CL01 to the domain | ✅ Done | [03-member-servers](docs/03-member-servers.md) |
-| 4 | OU structure (PowerShell) | ⏳ Next | |
+| 4 | OU structure (PowerShell) | ✅ Done | [04-ou-structure](docs/04-ou-structure.md) |
+| 5 | HR feed and role matrix | ⏳ Next | |
 
 ## Repository layout
 
