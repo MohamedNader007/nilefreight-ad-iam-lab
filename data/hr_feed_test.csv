@@ -1,0 +1,11 @@
+EmployeeID,FirstName,LastName,Department,Title,Location,ManagerEmployeeID,StartDate,Status
+E1001,Amr,Sabry,Sales,Sales Manager,Cairo,,2023-04-20,Active
+E1002,Fady,Saad,Finance,Finance Manager,Cairo,,2020-02-06,Active
+E1003,Abdelrahman,Shawky,HR,HR Manager,Cairo,,2016-06-02,Active
+E1004,Ashraf,Ali,Operations,Operations Manager,Cairo,,2018-09-12,Active
+E1005,Hesham,Mahmoud,IT,IT Manager,Cairo,,2025-04-09,Active
+E1006,Sherif,Wahba,Sales,Sales Representative,Cairo,E1001,2016-09-10,Active
+E1007,Adel,Mahmoud,Finance,Accountant,Cairo,E1002,2018-06-24,Active
+E1008,Ali,Youssef,HR,HR Specialist,Cairo,E1003,2020-09-12,Active
+E1009,Hassan,Selim,Operations,Logistics Coordinator,Cairo,E1004,2019-06-17,Active
+E1010,Khaled,Saad,IT,Helpdesk Technician,Cairo,E1005,2022-07-10,Active
