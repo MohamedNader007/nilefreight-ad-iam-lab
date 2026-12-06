@@ -18,7 +18,7 @@ function New-NFOU {
     }
 }
 
-# Top level
+
 New-NFOU -Name "NileFreight" -Path $domainname
 
 # Staff: one OU per site, one OU per department inside each site
