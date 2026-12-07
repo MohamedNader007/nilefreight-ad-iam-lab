@@ -33,7 +33,8 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | 2 | Second domain controller (DC02) and replication | ✅ Done | [02-second-dc](docs/02-second-dc.md) |
 | 3 | Join FS01 and CL01 to the domain | ✅ Done | [03-member-servers](docs/03-member-servers.md) |
 | 4 | OU structure (PowerShell) | ✅ Done | [04-ou-structure](docs/04-ou-structure.md) |
-| 5 | HR feed and role matrix | ⏳ Next | |
+| 5 | HR feed and role matrix | ✅ Done | [05-hr-feed-role-matrix](docs/05-hr-feed-role-matrix.md) |
+| 6 | Joiner automation (PowerShell) | ⏳ Next | |
 
 ## Repository layout
 
