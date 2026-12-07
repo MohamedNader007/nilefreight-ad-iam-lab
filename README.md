@@ -41,4 +41,5 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | --- | --- |
 | `docs/` | One doc per task, with screenshots in `docs/images/` |
 | `build/` | PowerShell scripts that build the lab |
+| `data/` | Fictional HR feed and role matrix used by the lifecycle scripts |
 | `runbooks/` | Troubleshooting guides |
