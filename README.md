@@ -34,7 +34,8 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | 3 | Join FS01 and CL01 to the domain | ✅ Done | [03-member-servers](docs/03-member-servers.md) |
 | 4 | OU structure (PowerShell) | ✅ Done | [04-ou-structure](docs/04-ou-structure.md) |
 | 5 | HR feed and role matrix | ✅ Done | [05-hr-feed-role-matrix](docs/05-hr-feed-role-matrix.md) |
-| 6 | Joiner automation (PowerShell) | ⏳ Next | |
+| 6 | Joiner automation (PowerShell) | ✅ Done | [06-joiner](docs/06-joiner.md) |
+| 7 | Mover automation (PowerShell) | ⏳ Next | |
 
 ## Repository layout
 
@@ -43,4 +44,5 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | `docs/` | One doc per task, with screenshots in `docs/images/` |
 | `build/` | PowerShell scripts that build the lab |
 | `data/` | Fictional HR feed and role matrix used by the lifecycle scripts |
+| `lifecycle/` | Joiner, Mover and Leaver scripts |
 | `runbooks/` | Troubleshooting guides |
