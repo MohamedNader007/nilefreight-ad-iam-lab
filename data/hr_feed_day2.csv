@@ -1,0 +1,254 @@
+EmployeeID,FirstName,LastName,Department,Title,Location,ManagerEmployeeID,StartDate,Status
+E1001,Amr,Sabry,Sales,Sales Manager,Cairo,,2023-04-20,Active
+E1002,Fady,Saad,Finance,Finance Manager,Cairo,,2020-02-06,Active
+E1003,Abdelrahman,Shawky,HR,HR Manager,Cairo,,2016-06-02,Active
+E1004,Ashraf,Ali,Operations,Operations Manager,Cairo,,2018-09-12,Active
+E1005,Hesham,Mahmoud,IT,IT Manager,Cairo,,2025-04-09,Active
+E1006,Sherif,Wahba,Sales,Sales Representative,Cairo,E1001,2016-09-10,Active
+E1007,Adel,Mahmoud,Finance,Accountant,Cairo,E1002,2018-06-24,Active
+E1008,Ali,Youssef,HR,HR Specialist,Cairo,E1003,2020-09-12,Active
+E1009,Hassan,Selim,Operations,Logistics Coordinator,Cairo,E1004,2019-06-17,Active
+E1010,Khaled,Saad,IT,Helpdesk Technician,Cairo,E1005,2022-07-10,Active
+E1011,Hossam,Badawy,Sales,Sales Manager,Alexandria,E1001,2017-02-03,Active
+E1012,Omar,Selim,Operations,Operations Manager,Alexandria,E1004,2016-09-01,Active
+E1013,Marwa,Hafez,Sales,Sales Representative,Alexandria,E1011,2020-10-17,Active
+E1014,Esraa,Wahba,Sales,Sales Representative,Cairo,E1001,2021-01-30,Active
+E1015,Ibrahim,Farouk,Sales,Sales Representative,Cairo,E1001,2023-11-03,Active
+E1016,Nour,Selim,Sales,Sales Representative,Cairo,E1001,2019-05-14,Active
+E1017,Ayman,Osman,Sales,Sales Representative,Cairo,E1001,2019-03-25,Active
+E1018,Nour,Fathy,Sales,Sales Representative,Cairo,E1001,2021-09-27,Active
+E1019,Ayman,Mansour,Sales,Sales Representative,Cairo,E1001,2021-06-25,Active
+E1020,Omar,Nasser,Sales,Sales Representative,Cairo,E1001,2022-06-05,Active
+E1021,Christine,Fawzy,Finance,Accountant,Cairo,E1002,2019-10-25,Active
+E1022,Rania,Tawfik,Sales,Sales Representative,Cairo,E1001,2022-07-03,Active
+E1023,Nour,Abdelaziz,Sales,Sales Representative,Cairo,E1001,2019-01-10,Active
+E1024,Omar,Mahmoud,Sales,Sales Representative,Cairo,E1001,2024-03-13,Active
+E1025,Mai,Selim,Sales,Sales Representative,Cairo,E1001,2023-08-22,Active
+E1026,Mona,Kamel,Sales,Sales Representative,Cairo,E1001,2023-07-01,Active
+E1027,Ziad,Ashour,Sales,Sales Representative,Cairo,E1001,2017-11-19,Active
+E1028,Marwa,Mahmoud,Sales,Sales Representative,Cairo,E1001,2018-06-12,Active
+E1029,Yasmin,Hamdy,Sales,Sales Representative,Cairo,E1001,2020-06-17,Active
+E1030,Marwan,Abdelaziz,Sales,Sales Representative,Cairo,E1001,2017-11-12,Active
+E1031,Kareem,Mostafa,Sales,Sales Representative,Cairo,E1001,2017-07-14,Active
+E1032,Marina,Nasser,Sales,Sales Representative,Cairo,E1001,2019-02-14,Active
+E1033,Nada,Kamel,Sales,Sales Representative,Cairo,E1001,2018-08-03,Active
+E1034,Khaled,Mansour,Sales,Sales Representative,Cairo,E1001,2018-08-08,Active
+E1035,Fatma,Tawfik,Sales,Sales Representative,Cairo,E1001,2025-04-27,Active
+E1036,Mina,Youssef,Sales,Sales Representative,Cairo,E1001,2016-01-17,Active
+E1037,Fady,Badawy,Sales,Sales Representative,Cairo,E1001,2022-11-02,Active
+E1038,Ali,Morsy,Sales,Sales Representative,Cairo,E1001,2022-12-04,Active
+E1039,Farida,Mahmoud,Sales,Sales Representative,Cairo,E1001,2021-02-13,Active
+E1040,Malak,Nasser,Sales,Sales Representative,Cairo,E1001,2020-05-26,Active
+E1041,Adel,Saad,Sales,Sales Representative,Cairo,E1001,2021-05-26,Active
+E1042,Mariam,Soliman,Sales,Sales Representative,Cairo,E1001,2016-10-02,Active
+E1043,Esraa,Khalil,Sales,Sales Representative,Cairo,E1001,2017-03-26,Active
+E1044,Mostafa,Saad,Sales,Sales Representative,Cairo,E1001,2016-01-01,Active
+E1045,Rania,Mohamed,Sales,Sales Representative,Cairo,E1001,2016-10-15,Active
+E1046,Rania,Kamel,Sales,Sales Representative,Cairo,E1001,2017-08-31,Active
+E1047,Nada,Girgis,Sales,Sales Representative,Cairo,E1001,2020-01-31,Active
+E1048,Hassan,Tawfik,Sales,Sales Representative,Cairo,E1001,2021-03-23,Active
+E1049,Waleed,Abdelaziz,Sales,Sales Representative,Cairo,E1001,2017-08-13,Active
+E1050,Ayman,Zaki,Sales,Sales Representative,Cairo,E1001,2021-05-14,Active
+E1051,Aya,Ramadan,Sales,Sales Representative,Cairo,E1001,2016-04-04,Active
+E1052,Yehia,Badawy,Sales,Sales Representative,Cairo,E1001,2017-08-23,Active
+E1053,Amira,Mohamed,Sales,Sales Representative,Cairo,E1001,2024-07-02,Active
+E1054,Youssef,Zaki,Sales,Sales Representative,Cairo,E1001,2021-10-24,Active
+E1055,Tarek,Ashour,Finance,Accountant,Cairo,E1002,2024-08-27,Active
+E1056,Fady,Morsy,Finance,Accountant,Cairo,E1002,2019-09-12,Active
+E1057,Rania,Soliman,Finance,Accountant,Cairo,E1002,2025-01-14,Terminated
+E1058,Adel,Ragab,Finance,Accountant,Cairo,E1002,2018-03-29,Active
+E1059,Sameh,Mohamed,Finance,Accountant,Cairo,E1002,2016-04-24,Active
+E1060,Marwa,Zaki,Finance,Accountant,Cairo,E1002,2018-03-04,Active
+E1061,Nada,Osman,Finance,Accountant,Cairo,E1002,2025-01-24,Active
+E1062,Nada,Badawy,Finance,Accountant,Cairo,E1002,2016-11-25,Active
+E1063,Sherif,ElSayed,Finance,Accountant,Cairo,E1002,2018-03-16,Active
+E1064,Seif,Habib,Finance,Accountant,Cairo,E1002,2022-11-04,Active
+E1065,Marwa,Ashour,Finance,Accountant,Cairo,E1002,2024-12-19,Active
+E1066,Christine,Fathy,Finance,Accountant,Cairo,E1002,2020-05-10,Active
+E1067,Malak,Soliman,Finance,Accountant,Cairo,E1002,2021-05-12,Active
+E1068,Hagar,Lotfy,Finance,Accountant,Cairo,E1002,2016-12-21,Active
+E1069,Farida,Sabry,Finance,Accountant,Cairo,E1002,2021-03-12,Active
+E1070,Youssef,Khalil,Finance,Accountant,Cairo,E1002,2017-11-27,Active
+E1071,Fatma,Mansour,Finance,Accountant,Cairo,E1002,2022-08-16,Active
+E1072,Jana,Mansour,Finance,Accountant,Cairo,E1002,2022-11-10,Active
+E1073,Kareem,Salem,Finance,Accountant,Cairo,E1002,2016-03-28,Active
+E1074,Karim,Ramadan,Sales,Sales Representative,Cairo,E1001,2024-05-27,Active
+E1075,Hagar,Soliman,HR,HR Specialist,Cairo,E1003,2025-04-06,Active
+E1076,Fatma,Zaki,HR,HR Specialist,Cairo,E1003,2018-05-21,Active
+E1077,Ibrahim,Wahba,HR,HR Specialist,Cairo,E1003,2019-08-28,Active
+E1078,Ashraf,Salem,HR,HR Specialist,Cairo,E1003,2016-09-06,Active
+E1079,Nada,Fouad,HR,HR Specialist,Cairo,E1003,2023-06-06,Active
+E1080,Yehia,Hegazy,HR,HR Specialist,Cairo,E1003,2025-04-10,Active
+E1081,Shaimaa,Salem,HR,HR Specialist,Cairo,E1003,2021-12-18,Active
+E1082,Abdelrahman,Mohamed,HR,HR Specialist,Cairo,E1003,2020-12-07,Active
+E1083,Rania,Hassan,Operations,Operations Supervisor,Cairo,E1004,2024-09-13,Active
+E1084,Aya,Mansour,Operations,Operations Supervisor,Cairo,E1004,2021-04-23,Active
+E1085,Salma,Nasser,Operations,Operations Supervisor,Cairo,E1004,2016-09-09,Active
+E1086,Yehia,Ramadan,Operations,Operations Supervisor,Cairo,E1004,2022-03-25,Active
+E1087,Karim,Nasser,Operations,Operations Supervisor,Cairo,E1004,2016-08-20,Active
+E1088,Peter,Ibrahim,Operations,Operations Supervisor,Cairo,E1004,2024-08-29,Active
+E1089,Kareem,Mohamed,Operations,Operations Supervisor,Cairo,E1004,2024-07-09,Active
+E1090,Wael,Morsy,Operations,Logistics Coordinator,Cairo,E1083,2022-10-18,Active
+E1091,Peter,Osman,Operations,Logistics Coordinator,Cairo,E1087,2021-09-12,Active
+E1092,Shaimaa,Hamdy,Operations,Logistics Coordinator,Cairo,E1087,2023-11-03,Active
+E1093,Amira,Zaki,Operations,Logistics Coordinator,Cairo,E1087,2022-04-10,Active
+E1094,Yasmin,Hegazy,Operations,Logistics Coordinator,Cairo,E1084,2017-05-13,Active
+E1095,Omar,Hamdy,Operations,Logistics Coordinator,Cairo,E1086,2020-10-20,Active
+E1096,Waleed,Fathy,Operations,Logistics Coordinator,Cairo,E1083,2024-09-17,Active
+E1097,Mai,Badawy,Operations,Logistics Coordinator,Cairo,E1084,2017-08-08,Active
+E1098,Esraa,Ragab,Operations,Logistics Coordinator,Cairo,E1085,2024-05-16,Active
+E1099,Marwan,Khalil,Operations,Logistics Coordinator,Cairo,E1083,2023-06-28,Terminated
+E1100,Hesham,Morsy,Operations,Logistics Coordinator,Cairo,E1084,2020-07-12,Active
+E1101,Sameh,Fawzy,Operations,Logistics Coordinator,Cairo,E1085,2017-01-12,Active
+E1102,Ayman,Nasser,Operations,Logistics Coordinator,Cairo,E1088,2021-02-21,Active
+E1103,Reem,Lotfy,Operations,Logistics Coordinator,Cairo,E1086,2021-10-20,Active
+E1104,Omar,Fathy,Operations,Logistics Coordinator,Cairo,E1087,2024-11-03,Active
+E1105,Salma,Abdelaziz,Operations,Logistics Coordinator,Cairo,E1084,2018-12-23,Active
+E1106,Khaled,Mostafa,Operations,Logistics Coordinator,Cairo,E1085,2024-06-22,Active
+E1107,Marina,Zaki,Operations,Logistics Coordinator,Cairo,E1084,2020-07-20,Active
+E1108,Abdelrahman,Selim,Operations,Logistics Coordinator,Cairo,E1084,2021-07-18,Active
+E1109,Peter,Mahmoud,Operations,Logistics Coordinator,Cairo,E1088,2024-12-19,Active
+E1110,Omar,Mostafa,Operations,Logistics Coordinator,Cairo,E1088,2016-03-09,Active
+E1111,Mina,Abdelaziz,Operations,Logistics Coordinator,Cairo,E1088,2022-10-27,Active
+E1112,Hassan,Fouad,Operations,Logistics Coordinator,Cairo,E1084,2016-02-17,Active
+E1113,Hagar,Mostafa,Operations,Logistics Coordinator,Cairo,E1085,2022-12-21,Active
+E1114,Ibrahim,Fathy,Operations,Logistics Coordinator,Cairo,E1084,2017-10-23,Active
+E1115,Hossam,Naguib,Operations,Logistics Coordinator,Cairo,E1085,2023-01-19,Active
+E1116,Islam,Youssef,Operations,Logistics Coordinator,Cairo,E1085,2020-12-30,Active
+E1117,Dina,Ashour,Operations,Logistics Coordinator,Cairo,E1087,2025-01-04,Active
+E1118,Mariam,Hassan,Operations,Logistics Coordinator,Cairo,E1083,2016-03-16,Active
+E1119,Hossam,Morsy,Operations,Logistics Coordinator,Cairo,E1088,2021-04-28,Active
+E1120,Salma,Gaber,Operations,Logistics Coordinator,Cairo,E1084,2023-05-13,Active
+E1121,Adel,Morsy,Operations,Logistics Coordinator,Cairo,E1086,2019-06-14,Active
+E1122,Sherif,Lotfy,Operations,Logistics Coordinator,Cairo,E1088,2018-03-24,Active
+E1123,Yasmin,Sabry,Operations,Logistics Coordinator,Cairo,E1088,2019-11-24,Active
+E1124,Fatma,Ali,Operations,Logistics Coordinator,Cairo,E1083,2023-01-05,Active
+E1125,Hagar,Khalil,Operations,Logistics Coordinator,Cairo,E1088,2016-08-14,Active
+E1126,Reem,Morsy,Operations,Logistics Coordinator,Cairo,E1083,2023-07-09,Active
+E1127,Bassem,Ibrahim,Operations,Logistics Coordinator,Cairo,E1085,2021-02-24,Active
+E1128,Nader,Hassan,Operations,Logistics Coordinator,Cairo,E1084,2018-12-14,Active
+E1129,Doaa,Fawzy,Operations,Logistics Coordinator,Cairo,E1085,2018-09-28,Active
+E1130,Mona,Shawky,Operations,Logistics Coordinator,Cairo,E1083,2019-12-31,Active
+E1131,Ramy,Abdelaziz,Operations,Logistics Coordinator,Cairo,E1084,2021-04-28,Active
+E1132,Hossam,Hamdy,Operations,Logistics Coordinator,Cairo,E1085,2021-08-29,Active
+E1133,Youssef,Mansour,Operations,Logistics Coordinator,Cairo,E1083,2020-06-24,Active
+E1134,Mohamed,Naguib,Operations,Logistics Coordinator,Cairo,E1087,2019-05-31,Active
+E1135,Gamal,Ramadan,Operations,Logistics Coordinator,Cairo,E1088,2025-07-26,Active
+E1136,Habiba,Girgis,Operations,Logistics Coordinator,Cairo,E1084,2020-05-14,Active
+E1137,Marwa,Mansour,Operations,Logistics Coordinator,Cairo,E1085,2019-03-09,Active
+E1138,Yasmin,Ibrahim,Operations,Logistics Coordinator,Cairo,E1088,2025-04-01,Active
+E1139,Mai,Gaber,Operations,Logistics Coordinator,Cairo,E1088,2024-03-24,Active
+E1140,Yasmin,Ramadan,Operations,Logistics Coordinator,Cairo,E1088,2024-06-10,Active
+E1141,Mohamed,Wahba,Operations,Logistics Coordinator,Cairo,E1087,2024-12-12,Active
+E1142,Habiba,Ragab,Operations,Logistics Coordinator,Cairo,E1088,2016-12-14,Active
+E1143,Ehab,Saad,Operations,Logistics Coordinator,Cairo,E1083,2020-03-22,Active
+E1144,Mohamed,Hafez,Operations,Logistics Coordinator,Cairo,E1086,2023-08-20,Active
+E1145,Ahmed,Fouad,Operations,Logistics Coordinator,Cairo,E1084,2024-12-11,Active
+E1146,Shaimaa,Hafez,Operations,Logistics Coordinator,Cairo,E1083,2017-01-11,Active
+E1147,Seif,Zaki,Operations,Logistics Coordinator,Cairo,E1088,2025-01-27,Active
+E1148,Heba,Shawky,Operations,Logistics Coordinator,Cairo,E1083,2018-08-03,Active
+E1149,Esraa,Tawfik,Operations,Logistics Coordinator,Cairo,E1088,2025-06-25,Active
+E1150,Mai,Soliman,Operations,Logistics Coordinator,Cairo,E1086,2016-11-13,Active
+E1151,Christine,Fawzy,Operations,Logistics Coordinator,Cairo,E1087,2022-12-19,Active
+E1152,Seif,Mahmoud,Operations,Logistics Coordinator,Cairo,E1087,2021-06-12,Active
+E1153,Salma,Shawky,Operations,Logistics Coordinator,Cairo,E1085,2023-07-30,Active
+E1154,Yehia,Youssef,Operations,Logistics Coordinator,Cairo,E1086,2021-03-18,Active
+E1155,Hassan,Nasser,Operations,Logistics Coordinator,Cairo,E1086,2018-03-27,Active
+E1156,Amira,ElSayed,Operations,Logistics Coordinator,Cairo,E1085,2016-03-12,Active
+E1157,Abdelrahman,Osman,Operations,Logistics Coordinator,Cairo,E1085,2019-01-05,Active
+E1158,Islam,Ali,Operations,Logistics Coordinator,Cairo,E1086,2022-07-09,Active
+E1159,Yehia,Zaki,Operations,Logistics Coordinator,Cairo,E1083,2020-01-12,Active
+E1160,Mai,Morsy,Operations,Logistics Coordinator,Cairo,E1084,2019-02-19,Active
+E1161,Heba,Tawfik,Operations,Logistics Coordinator,Cairo,E1083,2021-06-14,Active
+E1162,Ahmed,Tawfik,Operations,Logistics Coordinator,Cairo,E1086,2023-08-23,Active
+E1163,Amr,Hegazy,Operations,Logistics Coordinator,Cairo,E1086,2019-11-09,Active
+E1164,Ayman,Hassan,Operations,Logistics Coordinator,Cairo,E1086,2019-08-22,Active
+E1165,Christine,Sabry,IT,Systems Administrator,Cairo,E1005,2017-05-06,Active
+E1166,Rana,Hassan,IT,Systems Administrator,Cairo,E1005,2024-04-18,Active
+E1167,Ehab,Ali,IT,Systems Administrator,Cairo,E1005,2020-05-28,Active
+E1168,Gamal,Ali,IT,Systems Administrator,Cairo,E1005,2020-01-17,Active
+E1169,Malak,Mostafa,IT,Systems Administrator,Cairo,E1005,2025-07-31,Active
+E1170,Karim,Mahmoud,IT,Systems Administrator,Cairo,E1005,2025-05-11,Active
+E1171,Mai,Mansour,IT,Systems Administrator,Cairo,E1005,2018-10-18,Active
+E1172,Hagar,Morsy,IT,Helpdesk Technician,Cairo,E1005,2019-07-16,Active
+E1173,Ehab,Gaber,IT,Helpdesk Technician,Cairo,E1005,2016-04-28,Active
+E1174,Mai,Sabry,IT,Helpdesk Technician,Cairo,E1005,2022-03-19,Active
+E1175,Youssef,Mahmoud,IT,Helpdesk Technician,Cairo,E1005,2024-03-18,Active
+E1176,Wael,Salem,IT,Helpdesk Technician,Cairo,E1005,2023-03-24,Active
+E1177,Doaa,Salem,IT,Helpdesk Technician,Cairo,E1005,2017-11-30,Active
+E1178,Ayman,Youssef,IT,Helpdesk Technician,Cairo,E1005,2019-05-04,Active
+E1179,Mina,Sabry,IT,Helpdesk Technician,Cairo,E1005,2023-05-10,Active
+E1180,Seif,Nasser,IT,Helpdesk Technician,Cairo,E1005,2023-07-02,Active
+E1181,Tarek,Khalil,IT,Helpdesk Technician,Cairo,E1005,2016-11-03,Active
+E1182,Marwan,Nasser,IT,Helpdesk Technician,Cairo,E1005,2018-06-20,Active
+E1183,Kareem,Soliman,Sales,Sales Representative,Alexandria,E1011,2018-09-26,Active
+E1184,Ibrahim,Badawy,Sales,Sales Representative,Alexandria,E1011,2018-11-24,Active
+E1185,Rana,Mohamed,Sales,Sales Representative,Alexandria,E1011,2024-05-28,Active
+E1186,Reem,Hegazy,Sales,Sales Representative,Alexandria,E1011,2024-05-12,Active
+E1187,Ramy,Mostafa,Sales,Sales Representative,Alexandria,E1011,2019-10-17,Terminated
+E1188,Marwa,Mostafa,Sales,Sales Representative,Alexandria,E1011,2022-06-10,Active
+E1189,Yasmin,Morsy,Sales,Sales Representative,Alexandria,E1011,2021-12-07,Active
+E1190,Marina,Shawky,Sales,Sales Representative,Alexandria,E1011,2017-01-14,Active
+E1191,Ibrahim,Kamel,Sales,Sales Representative,Alexandria,E1011,2020-06-25,Active
+E1192,Hagar,Naguib,Sales,Sales Representative,Alexandria,E1011,2025-07-08,Active
+E1193,Fatma,Salem,Sales,Sales Representative,Alexandria,E1011,2016-05-12,Active
+E1194,Seif,Wahba,Sales,Sales Representative,Alexandria,E1011,2021-06-29,Active
+E1195,Adel,Ramadan,Sales,Sales Representative,Alexandria,E1011,2021-04-01,Active
+E1196,Heba,Saad,Sales,Sales Representative,Alexandria,E1011,2018-07-05,Active
+E1197,Yehia,Saad,Finance,Accountant,Alexandria,E1002,2025-04-03,Active
+E1198,Mai,Fouad,Finance,Accountant,Alexandria,E1002,2016-12-14,Active
+E1199,Mahmoud,Hassan,Finance,Accountant,Alexandria,E1002,2024-10-09,Active
+E1200,Moataz,Ibrahim,Finance,Accountant,Alexandria,E1002,2023-03-28,Active
+E1201,Yasmin,Zaki,Finance,Accountant,Alexandria,E1002,2021-12-03,Active
+E1202,Habiba,Fathy,HR,HR Specialist,Alexandria,E1003,2017-02-11,Active
+E1203,Yehia,Wahba,HR,HR Specialist,Alexandria,E1003,2018-02-24,Active
+E1204,Sherif,Girgis,HR,HR Specialist,Alexandria,E1003,2016-01-05,Active
+E1205,Waleed,Fouad,Operations,Operations Supervisor,Alexandria,E1012,2019-02-15,Active
+E1206,Mai,Hamdy,Operations,Operations Supervisor,Alexandria,E1012,2021-04-30,Active
+E1207,Kareem,Hamdy,Operations,Operations Supervisor,Alexandria,E1012,2016-04-29,Active
+E1208,Mona,Mahmoud,Operations,Logistics Coordinator,Alexandria,E1206,2016-03-30,Active
+E1209,Ashraf,Abdelaziz,Operations,Logistics Coordinator,Alexandria,E1205,2018-11-19,Active
+E1210,Amira,Badawy,Operations,Logistics Coordinator,Alexandria,E1205,2018-07-17,Active
+E1211,Ayman,Hegazy,Operations,Logistics Coordinator,Alexandria,E1206,2020-01-24,Active
+E1212,Ahmed,Youssef,Operations,Logistics Coordinator,Alexandria,E1207,2024-04-15,Active
+E1213,Marwan,Soliman,Operations,Logistics Coordinator,Alexandria,E1207,2019-06-30,Active
+E1214,Sherif,Zaki,Operations,Logistics Coordinator,Alexandria,E1205,2024-07-11,Active
+E1215,Wael,Tawfik,Operations,Logistics Coordinator,Alexandria,E1206,2022-11-03,Active
+E1216,Marwa,Hegazy,Operations,Logistics Coordinator,Alexandria,E1205,2023-06-18,Active
+E1217,Mohamed,Girgis,Operations,Logistics Coordinator,Alexandria,E1205,2017-08-04,Active
+E1218,Mostafa,Farouk,Operations,Logistics Coordinator,Alexandria,E1206,2020-05-30,Active
+E1219,Nancy,Fawzy,Operations,Logistics Coordinator,Alexandria,E1206,2024-03-20,Active
+E1220,Amira,Khalil,Operations,Logistics Coordinator,Alexandria,E1205,2019-09-10,Active
+E1221,Nada,Osman,Operations,Logistics Coordinator,Alexandria,E1205,2016-05-10,Active
+E1222,Reem,Badawy,Operations,Logistics Coordinator,Alexandria,E1206,2019-09-20,Active
+E1223,Ahmed,Abdelaziz,Operations,Logistics Coordinator,Alexandria,E1206,2019-02-20,Active
+E1224,Rana,Kamel,Operations,Logistics Coordinator,Alexandria,E1205,2019-12-31,Active
+E1225,Hagar,Abdelaziz,Operations,Logistics Coordinator,Alexandria,E1206,2016-07-20,Active
+E1226,Ehab,Hafez,Operations,Logistics Coordinator,Alexandria,E1207,2021-01-02,Active
+E1227,Seif,Mohamed,Operations,Logistics Coordinator,Alexandria,E1205,2023-01-31,Active
+E1228,Adel,Ibrahim,Operations,Logistics Coordinator,Alexandria,E1206,2020-03-18,Active
+E1229,Mostafa,Zaki,Operations,Logistics Coordinator,Alexandria,E1205,2018-03-09,Active
+E1230,Samir,Lotfy,Operations,Logistics Coordinator,Alexandria,E1207,2020-01-26,Active
+E1231,Wael,Ibrahim,Operations,Logistics Coordinator,Alexandria,E1206,2018-12-09,Active
+E1232,Sara,Mostafa,Operations,Logistics Coordinator,Alexandria,E1207,2019-05-03,Active
+E1233,Rania,Ali,Operations,Logistics Coordinator,Alexandria,E1205,2016-04-09,Active
+E1234,Ziad,Kamel,Operations,Logistics Coordinator,Alexandria,E1205,2024-11-09,Active
+E1235,Christine,Tawfik,Operations,Logistics Coordinator,Alexandria,E1206,2017-06-27,Active
+E1236,Waleed,Mansour,Operations,Logistics Coordinator,Alexandria,E1206,2022-10-23,Active
+E1237,Hany,Fouad,Operations,Logistics Coordinator,Alexandria,E1205,2020-01-22,Active
+E1238,Hossam,Sabry,Operations,Logistics Coordinator,Alexandria,E1207,2024-06-10,Active
+E1239,Omar,Ibrahim,Operations,Logistics Coordinator,Alexandria,E1205,2021-05-27,Active
+E1240,Tarek,Gaber,Operations,Logistics Coordinator,Alexandria,E1207,2017-03-06,Active
+E1241,Youssef,Shawky,Operations,Logistics Coordinator,Alexandria,E1205,2017-01-29,Active
+E1242,Nader,Farouk,Operations,Logistics Coordinator,Alexandria,E1206,2018-08-17,Active
+E1243,Wael,Hamdy,Operations,Logistics Coordinator,Alexandria,E1205,2024-05-21,Active
+E1244,Laila,Fathy,Operations,Logistics Coordinator,Alexandria,E1207,2024-09-28,Active
+E1245,Moataz,Mostafa,Operations,Logistics Coordinator,Alexandria,E1206,2020-03-07,Active
+E1246,Rana,Osman,Operations,Logistics Coordinator,Alexandria,E1206,2018-10-10,Active
+E1247,Amr,Youssef,Operations,Logistics Coordinator,Alexandria,E1205,2022-06-26,Active
+E1248,Adel,Zaki,Operations,Logistics Coordinator,Alexandria,E1205,2018-10-04,Active
+E1249,Sherif,Saad,IT,Helpdesk Technician,Alexandria,E1005,2023-04-30,Active
+E1250,Mahmoud,Saad,IT,Helpdesk Technician,Alexandria,E1005,2016-01-19,Active
+E1251,Youssef,Habib,Sales,Sales Representative,Alexandria,E1011,2026-12-14,Active
+E1252,Laila,Hassan,HR,HR Specialist,Cairo,E1003,2026-12-14,Active
+E1253,Omar,Gaber,Operations,Logistics Coordinator,Alexandria,E1205,2026-12-14,Active
