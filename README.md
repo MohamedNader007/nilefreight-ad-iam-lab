@@ -36,7 +36,8 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | 5 | HR feed and role matrix | ✅ Done | [05-hr-feed-role-matrix](docs/05-hr-feed-role-matrix.md) |
 | 6 | Joiner automation (PowerShell) | ✅ Done | [06-joiner](docs/06-joiner.md) |
 | 7 | Mover automation (PowerShell) | ✅ Done | [07-mover](docs/07-mover.md) |
-| 8 | Leaver automation (PowerShell) | ⏳ Next | |
+| 8 | Leaver automation (PowerShell) | ✅ Done | [08-leaver](docs/08-leaver.md) |
+| 9 | File shares with AGDLP | ⏳ Next | |
 
 ## Repository layout
 
