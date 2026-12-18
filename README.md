@@ -37,7 +37,8 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | 6 | Joiner automation (PowerShell) | ✅ Done | [06-joiner](docs/06-joiner.md) |
 | 7 | Mover automation (PowerShell) | ✅ Done | [07-mover](docs/07-mover.md) |
 | 8 | Leaver automation (PowerShell) | ✅ Done | [08-leaver](docs/08-leaver.md) |
-| 9 | File shares with AGDLP | ⏳ Next | |
+| 9 | File shares with AGDLP | ✅ Done | [09-file-shares](docs/09-file-shares.md) |
+| 10 | Group Policy baseline | ⏳ Next | |
 
 ## Repository layout
 
