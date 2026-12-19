@@ -16,7 +16,7 @@ foreach ($emp in $employees){
                 $sam = "$base$n"
                 $n++
             }
-            $plain    = "Nf-" + (Get-Random -Minimum 100000 -Maximum 999999) + "!"
+            $plain    = "Nf-" + (Get-Random -Minimum 10000000 -Maximum 99999999) + "!"
             $Password = ConvertTo-SecureString $plain -AsPlainText -Force
             $manager = $null
             if($emp.ManagerEmployeeID){
