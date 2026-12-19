@@ -39,8 +39,8 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | 8 | Leaver automation (PowerShell) | ✅ Done | [08-leaver](docs/08-leaver.md) |
 | 9 | File shares with AGDLP | ✅ Done | [09-file-shares](docs/09-file-shares.md) |
 | 10 | Group Policy baseline | ✅ Done | [10-group-policy](docs/10-group-policy.md) |
-| 11 | Admin accounts, Protected Users and LAPS | ⏳ Next | |
-| 12 | Helpdesk delegation (password resets, unlocks) | 📝 Planned | |
+| 11 | Admin accounts, Protected Users and LAPS | ✅ Done | [11-admin-laps](docs/11-admin-laps.md) |
+| 12 | Helpdesk delegation (password resets, unlocks) | ⏳ Next | |
 | 13 | Access and hygiene reports (PowerShell) | 📝 Planned | |
 | 14 | Troubleshooting runbooks | 📝 Planned | |
 | 15 | Final review and demo | 📝 Planned | |
