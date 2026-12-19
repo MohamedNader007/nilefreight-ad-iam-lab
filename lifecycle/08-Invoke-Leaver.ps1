@@ -10,7 +10,7 @@ foreach ($emp in $employees){
 
         Disable-ADAccount -Identity $user
 
-        $plain    = "Nf-" + (Get-Random -Minimum 100000 -Maximum 999999) + "!"
+        $plain    = "Nf-" + (Get-Random -Minimum 10000000 -Maximum 99999999) + "!"
         $Password = ConvertTo-SecureString $plain -AsPlainText -Force
         Set-ADAccountPassword -Identity $user -Reset -NewPassword $Password
 
