@@ -40,6 +40,10 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | 9 | File shares with AGDLP | ✅ Done | [09-file-shares](docs/09-file-shares.md) |
 | 10 | Group Policy baseline | ✅ Done | [10-group-policy](docs/10-group-policy.md) |
 | 11 | Admin accounts, Protected Users and LAPS | ⏳ Next | |
+| 12 | Helpdesk delegation (password resets, unlocks) | 📝 Planned | |
+| 13 | Access and hygiene reports (PowerShell) | 📝 Planned | |
+| 14 | Troubleshooting runbooks | 📝 Planned | |
+| 15 | Final review and demo | 📝 Planned | |
 
 ## Repository layout
 
