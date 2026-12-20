@@ -41,8 +41,8 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | 10 | Group Policy baseline | ✅ Done | [10-group-policy](docs/10-group-policy.md) |
 | 11 | Admin accounts, Protected Users and LAPS | ✅ Done | [11-admin-laps](docs/11-admin-laps.md) |
 | 12 | Helpdesk delegation (password resets, unlocks) | ✅ Done | [12-helpdesk-delegation](docs/12-helpdesk-delegation.md) |
-| 13 | Access and hygiene reports (PowerShell) | ⏳ Next | |
-| 14 | Troubleshooting runbooks | 📝 Planned | |
+| 13 | Access and hygiene reports (PowerShell) | ✅ Done | [13-access-reports](docs/13-access-reports.md) |
+| 14 | Troubleshooting runbooks | ⏳ Next | |
 | 15 | Final review and demo | 📝 Planned | |
 
 ## Repository layout
@@ -53,4 +53,5 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | `build/` | PowerShell scripts that build the lab |
 | `data/` | Fictional HR feed and role matrix used by the lifecycle scripts |
 | `lifecycle/` | Joiner, Mover and Leaver scripts |
+| `reports/` | Access and hygiene report script |
 | `runbooks/` | Troubleshooting guides |
