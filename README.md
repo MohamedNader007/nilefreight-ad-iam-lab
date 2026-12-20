@@ -1,20 +1,30 @@
 # Nile Freight Co. — Active Directory Identity Foundation
 
-> 🚧 **Work in progress.** Built task by task; see the progress table below.
-
 An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-person logistics company with offices in Cairo and Alexandria. It focuses on the everyday work of an IAM engineer: getting people the right access when they join, changing it when they move, removing it when they leave, and proving who has access to what.
 
-## What it covers
+## Highlights
 
-- Two domain controllers and DNS for `ad.nilefreight.com`
-- OU design and naming standards
-- Joiner-Mover-Leaver automation in PowerShell from an HR feed
-- Role-based access to file shares (AGDLP)
-- Group Policy: password policies and a workstation baseline
-- Separate admin accounts, Protected Users and Windows LAPS
-- Delegated Helpdesk rights
-- Auditing, access-review and hygiene reports
-- Troubleshooting runbooks
+- **250 users** created from an HR feed by a PowerShell Joiner script, then moved and offboarded by Mover and Leaver scripts
+- **13 role groups** and **12 resource groups** for file shares, following AGDLP
+- **4 GPOs:** password and lockout policy, workstation screen lock, mapped drive, Windows LAPS
+- **Least privilege:** separate admin account in Protected Users, LAPS on workstations, and a Helpdesk that can reset passwords and read LAPS without being Domain Admin
+- **Access report** with 5 checks: it caught 2 issues I planted to test it (an orphan account and a password that never expires), plus an unmanaged local admin I found myself. All 3 were fixed and verified with a second run
+- **5 troubleshooting runbooks** based on problems I hit while building it
+
+## How it fits together
+
+```mermaid
+flowchart LR
+    HR[HR feed CSV] --> JML[Joiner / Mover / Leaver scripts]
+    JML --> U[Users in Staff OU]
+    U --> GG[Role groups GG_*]
+    GG --> DL[Resource groups DL_FS01_*]
+    DL --> FS[FS01 file shares]
+    GPO[GPOs] --> CL[CL01 workstation]
+    HD[Helpdesk GG_IT_Helpdesk] --> D1[Reset and unlock on Staff]
+    HD --> D2[Read LAPS on Workstations]
+    REP[Access report] -.audits.-> U
+```
 
 ## Lab environment
 
@@ -43,7 +53,15 @@ An Active Directory identity platform for **Nile Freight Co.**, a fictional 250-
 | 12 | Helpdesk delegation (password resets, unlocks) | ✅ Done | [12-helpdesk-delegation](docs/12-helpdesk-delegation.md) |
 | 13 | Access and hygiene reports (PowerShell) | ✅ Done | [13-access-reports](docs/13-access-reports.md) |
 | 14 | Troubleshooting runbooks | ✅ Done | [runbooks](runbooks/README.md) |
-| 15 | Final review and demo | ⏳ Next | |
+| 15 | Final review | ✅ Done | This README |
+
+## What I learned
+
+The hardest part for me was writing PowerShell. I was new to it, so I wrote the Joiner, Mover, Leaver and report scripts step by step, running them with -WhatIf first and fixing one error at a time. By the end I understood why each line is there, not just what it does.
+
+## Next
+
+A Microsoft Entra ID project built on the same company, and the SC-300 exam.
 
 ## Repository layout
 
